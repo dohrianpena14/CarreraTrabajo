@@ -1,0 +1,10 @@
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\bin\Debug\CarreraTrabajo.exe.config
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\bin\Debug\CarreraTrabajo.exe
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\bin\Debug\CarreraTrabajo.pdb
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.csproj.AssemblyReference.cache
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.Form1.resources
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.Properties.Resources.resources
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.csproj.GenerateResource.cache
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.csproj.CoreCompileInputs.cache
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.exe
+C:\Users\dohri\source\repos\CarreraTrabajo\CarreraTrabajo\obj\Debug\CarreraTrabajo.pdb
